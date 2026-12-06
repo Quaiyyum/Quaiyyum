@@ -33,9 +33,9 @@ Master of IT student at the University of Waikato · Preparing for Microsoft DP-
 
 ### 🧰 Tools
 
-**Analytics:** Power BI · DAX · Microsoft Fabric · Excel (dynamic arrays, PivotTables) · SQL
-**Code:** Python (pandas, scikit-learn, PyTorch) · SQLite · Streamlit · Git
-**Automation:** Power Automate · LLM extraction and RAG · YAML-driven pipelines
+- **Analytics:** Power BI · DAX · Microsoft Fabric · Excel (dynamic arrays, PivotTables) · SQL
+- **Code:** Python (pandas, scikit-learn, PyTorch) · SQLite · Streamlit · Git
+- **Automation:** Power Automate · LLM extraction and RAG · YAML-driven pipelines
 
 ### 💼 Background
 
