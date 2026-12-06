@@ -1,28 +1,43 @@
 ### Hi, I'm Saleh 👋
 
-I bring 18+ years of technology and telecom experience with Huawei and Nokia, including technology project delivery, service delivery, RFP solutioning, customer-facing technical coordination and operational reporting across APAC.
+**Data analyst and delivery lead in Hamilton, New Zealand.** I spent 18 years delivering telecom networks for Huawei and Nokia across Asia Pacific, from core network engineering to running $100M+ programs. Now I turn that operational knowledge into data products: Power BI and Microsoft Fabric models, Python pipelines and practical automation.
 
-Currently building hands-on expertise in Python, SQL, data analytics, AI/RAG systems and Power BI, while developing practical projects that combine software engineering with real-world business problems.
+Master of IT student at the University of Waikato · Preparing for Microsoft DP-600 (Fabric Analytics Engineer)
 
-**Featured project:** [business-rules-assistant](https://github.com/Quaiyyum/business-rules-assistant) — a RAG assistant over NZ vehicle regulations, with version-controlled YAML rules, local embeddings, cited answers, a staff-correction loop and an evaluation harness.
+🌐 **Portfolio site:** [quaiyyum.github.io](https://quaiyyum.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/salehquaiyyum/)
 
-### 🔧 Current Focus
+---
 
-- Python for data analysis and AI applications
-- SQL and database development
-- RAG / LLM-assisted systems
-- Data analytics and Power BI
-- Building practical software projects for real-world problems
+### 📊 Data analytics
 
-### 💼 Professional Background
+| Project | What it shows |
+| --- | --- |
+| [telecom-inventory-analytics-excel](https://github.com/Quaiyyum/telecom-inventory-analytics-excel) | Two end-to-end inventory models (regional spare parts for 17 operators, and a 1,000-site rollout), built in Excel and rebuilt in Power BI with a semantic model and DAX |
+| SPMS Analytics Platform *(in progress)* | Microsoft Fabric end to end: lakehouse, warehouse, semantic model and a data agent, built around a simulated spare-parts business |
 
-- 18+ years delivering technology solutions in telecommunications
-- Experience with global technology companies including **Huawei and Nokia**
-- Technology project and service delivery across APAC
-- RFP solutioning and customer-facing technical coordination
-- Operational reporting, performance analysis and stakeholder engagement
+### ⚙️ Automation and AI
 
-### 📫 Connect
+| Project | What it shows |
+| --- | --- |
+| [ai-document-intake](https://github.com/Quaiyyum/ai-document-intake) | LLM extraction from PDFs with evidence quotes, rule-based confidence, a human review queue and a Power BI status dashboard. Fields live in YAML, so one config change re-points it at a new document type |
+| [business-rules-assistant](https://github.com/Quaiyyum/business-rules-assistant) | A RAG assistant over NZ vehicle rules: version-controlled YAML rules, local embeddings, cited answers, a staff-correction loop and an evaluation harness |
 
-- [LinkedIn](https://www.linkedin.com/in/salehquaiyyum/)
-- Based in Hamilton, New Zealand
+### 🧪 Machine learning
+
+| Project | What it shows |
+| --- | --- |
+| [petri-dish-colony-classification](https://github.com/Quaiyyum/petri-dish-colony-classification) | 16-class image classification: CNN from scratch vs transfer learning. An SVM on fine-tuned embeddings beat end-to-end fine-tuning by 7.8 points |
+
+---
+
+### 🧰 Tools
+
+**Analytics:** Power BI · DAX · Microsoft Fabric · Excel (dynamic arrays, PivotTables) · SQL
+**Code:** Python (pandas, scikit-learn, PyTorch) · SQLite · Streamlit · Git
+**Automation:** Power Automate · LLM extraction and RAG · YAML-driven pipelines
+
+### 💼 Background
+
+- **Program and delivery management:** Huawei (2007–2018) and Nokia (2018–2026). Led a $150M+ operator merger program, a $100M+ 1,500-site RAN swap, and a 72M-subscriber cloud core migration
+- **Inventory and spares:** ran a $200M+/year regional spare-parts portfolio across APAC, with Power BI reporting from Bangladesh to New Zealand
+- **Now:** AI automation, Power BI and data intern at a NZ finance company, building Power Automate flows and Fabric dashboards
