@@ -21,6 +21,7 @@ Master of IT student at the University of Waikato · Preparing for Microsoft DP-
 | --- | --- |
 | [ai-document-intake](https://github.com/Quaiyyum/ai-document-intake) | LLM extraction from PDFs with evidence quotes, rule-based confidence, a human review queue and a Power BI status dashboard. Fields live in YAML, so one config change re-points it at a new document type |
 | [business-rules-assistant](https://github.com/Quaiyyum/business-rules-assistant) | A RAG assistant over NZ vehicle rules: version-controlled YAML rules, local embeddings, cited answers, a staff-correction loop and an evaluation harness |
+| Open-stack intake and reporting *(planned)* | The survey intake and reporting pattern I built on Power Automate and Fabric at work, rebuilt on Python, Postgres, n8n and Metabase |
 
 ### 🧪 Machine learning
 
