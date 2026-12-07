@@ -4,7 +4,7 @@
 
 Master of IT student at the University of Waikato · Preparing for Microsoft DP-600 (Fabric Analytics Engineer)
 
-🌐 **Portfolio site:** [quaiyyum.github.io](https://quaiyyum.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/salehquaiyyum/)
+🌐 **Portfolio site:** [salehquaiyyum.me](https://salehquaiyyum.me) · 💼 [LinkedIn](https://www.linkedin.com/in/salehquaiyyum/)
 
 ---
 
